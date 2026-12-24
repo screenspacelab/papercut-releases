@@ -3,6 +3,15 @@
   <channel>
     <title>Papercut</title>
     <item>
+      <title>Papercut 0.9.7</title>
+      <pubDate>Thu, 24 Dec 2026 21:58:50 +0100</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The call now sends the microphone you record with, and plays only on the output you chose. Before, a headset could put its own microphone (or silence) into the call.</p><p>Your microphone&#x27;s level now sets itself: Papercut listens for speech and turns the microphone up or down, so nobody comes through too soft or too loud. The input volume slider is gone.</p><p>Reduce noise in the call: a tick box in Settings for yourself, and one for each person in the call, so you can switch it on for someone who sounds noisy. It never touches the recordings.</p>]]></description>
+      <enclosure url="https://github.com/screenspacelab/papercut-releases/releases/download/v0.9.7/Papercut-0.9.7.dmg" type="application/octet-stream" sparkle:edSignature="I97qJkhgBVksfKLislFHfjhgBySFjejDGbT+zxoX++L++WCjng6CfbtHpLfCQ1T8Cfh3qoDTVipzIlHlAA4jAg==" length="21974537"/>
+    </item>
+    <item>
       <title>Papercut 0.9.6</title>
       <pubDate>Sat, 19 Dec 2026 11:55:39 +0100</pubDate>
       <sparkle:version>21</sparkle:version>
